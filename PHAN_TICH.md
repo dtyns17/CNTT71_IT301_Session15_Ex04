@@ -68,7 +68,7 @@ Không có thuật toán tốt nhất cho mọi đầu vào. Insertion phù hợ
 Trong Insertion Sort, nếu đếm cả điều kiện `j >= 0`, số lần kiểm tra điều kiện này là S + (n - 1), trong đó S là tổng số lần dịch. Nếu cộng vào số so sánh dữ liệu C, tổng mới là C + S + (n - 1).
 
 - n = 100 đã xếp: C = 99, S = 0, kiểm tra biên = 99, tổng = **198**.
-- n = 100 xếp ngược: C = 4950, S = 4950, kiểm tra biên = 5049, tổng = **9999**.
+- n = 100 xếp ngược: C = 4950, S = 4950, kiểm tra biên = 5049, tổng = **14949**.
 
 Cộng điều kiện vòng lặp làm thay đổi số đếm và hằng số, nhưng không đổi bậc tăng trưởng trường hợp xấu nhất O(n²). Khi n gấp đôi, số đếm trường hợp xấu nhất tăng xấp xỉ 4 lần (không nhất thiết đúng tuyệt đối do số hạng tuyến tính).
 
